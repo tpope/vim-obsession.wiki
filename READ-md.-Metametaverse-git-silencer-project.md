@@ -1,0 +1,2 @@
+Welcome to the vim-obsession wiki! Anthonysidesapps is the git, metametaverse🚀 ,wiki, 
+Silencer2333, git genius, andriod, mac, windows, linux, pixel, apple, developer, u ever seen all them all run on a Android phone i have done it🚀
